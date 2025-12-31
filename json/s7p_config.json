@@ -1,0 +1,71 @@
+{
+    "css7pdriver1": {
+        "configs": [
+            {
+                "$schema": "https://siemens.com",
+                "config": {
+                    "connections": [
+                        {
+                            "parameters": {
+                                "ip_address": "1.1.1.1",
+                                "password": "",
+                                "use_source_timestamp": false
+                            },
+                            "datapoints": [
+                                {
+                                    "name": "tag12",
+                                    "data_type": "String",
+                                    "address": {
+                                        "address_string": "0x12"
+                                    },
+                                    "access_mode": "r"
+                                },
+                                {
+                                    "name": "tag13",
+                                    "data_type": "String",
+                                    "address": {
+                                        "address_string": "0x12"
+                                    },
+                                    "access_mode": "r"
+                                },
+                                {
+                                    "name": "tag14",
+                                    "data_type": "String",
+                                    "address": {
+                                        "address_string": "0x12"
+                                    },
+                                    "access_mode": "r"
+                                },
+                                {
+                                    "name": "tag15",
+                                    "data_type": "String",
+                                    "address": {
+                                        "address_string": "0x12"
+                                    },
+                                    "access_mode": "r"
+                                },
+                                {
+                                    "name": "tag16",
+                                    "data_type": "String",
+                                    "address": {
+                                        "address_string": "0x12"
+                                    },
+                                    "access_mode": "r"
+                                },
+                                {
+                                    "name": "tag17",
+                                    "data_type": "String",
+                                    "address": {
+                                        "address_string": "0x12"
+                                    },
+                                    "access_mode": "r"
+                                }
+                            ],
+                            "name": "ds"
+                        }
+                    ]
+                }
+            }
+        ]
+    }
+}
